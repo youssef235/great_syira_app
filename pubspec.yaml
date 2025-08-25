@@ -1,0 +1,91 @@
+name: ciaosyria
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  firebase_core: ^3.13.0
+  flutter_bloc: ^9.0.0
+  bloc: ^9.0.0
+  cloud_firestore: ^5.6.6
+  firebase_storage: ^12.4.5
+  firebase_auth: ^5.5.2
+  equatable: ^2.0.7
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.1
+  intl: ^0.20.2
+  http: ^1.3.0
+  get_it: ^8.0.3
+  animate_do: ^4.2.0
+  google_fonts: ^6.2.1
+  google_maps_flutter: ^2.12.3
+  geolocator: ^14.0.1
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.3
+  dio: ^5.8.0+1
+  permission_handler: ^12.0.0+1
+  record: ^4.4.4
+  audioplayers: ^6.4.0
+  file_picker: ^10.1.9
+  carousel_slider: ^5.0.0
+  logger: ^2.5.0
+  country_picker: ^2.0.27
+  animated_text_kit: ^4.2.3
+  timeago: ^3.7.1
+  cached_network_image: ^3.4.1
+  web_socket_channel: ^3.0.3
+  firebase_messaging: ^15.2.10
+  flutter_staggered_grid_view: ^0.7.0
+  shimmer: ^3.0.0
+  flutter_staggered_animations: ^1.1.1
+  device_preview: ^1.3.1
+  flutter_screenutil: ^5.9.3
+  animations: ^2.0.11
+  geocoding: ^4.0.0
+  async: ^2.13.0
+  flutter_local_notifications: ^19.4.0
+  platform: ^3.1.6
+  connectivity_plus: ^6.1.4
+  flutter_image_compress: ^2.4.0
+  dropdown_button2: ^2.3.9
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/imgs/banner.png
+    - assets/imgs/otp.png
+    - assets/imgs/loading.gif
+    - assets/imgs/copon.png
+
+
+  fonts:
+    - family: ArabicFont
+      fonts:
+        - asset: assets/fonts/arabic.ttf
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Black.ttf
+        - asset: assets/fonts/Cairo-ExtraLight.ttf
+        - asset: assets/fonts/Cairo-Light.ttf
+        - asset: assets/fonts/Cairo-Medium.ttf
+        - asset: assets/fonts/Cairo-Regular.ttf
